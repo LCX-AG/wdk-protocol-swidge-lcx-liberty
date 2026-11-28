@@ -33,11 +33,11 @@
     "e2e": "node tests/e2e/fork-base.js"
   },
   "dependencies": {
-    "@tetherto/wdk-wallet": "1.0.0-beta.25",
-    "bare-node-runtime": "^1.1.4"
+    "@tetherto/wdk-wallet": "1.0.0-beta.26",
+    "bare-node-runtime": "^1.5.2"
   },
   "devDependencies": {
-    "@tetherto/wdk-wallet-evm": "1.0.0-beta.24",
+    "@tetherto/wdk-wallet-evm": "1.0.0-beta.27",
     "cross-env": "10.1.0",
     "jest": "30.4.2",
     "standard": "17.1.2",
