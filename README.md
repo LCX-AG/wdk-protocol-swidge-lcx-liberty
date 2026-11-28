@@ -267,6 +267,11 @@ npm run lint
 npm run build:types
 ```
 
+`npm audit` reports no vulnerabilities. Jest 30.5.2 still depends on glob 13 and minimatch 10, which
+have advisories (GHSA-3g3m-2fjr-6pw4, GHSA-g3hv-75wg-m249), so `overrides` in `package.json` moves
+them to the patched glob 14.0.6 and minimatch 11.0.9. The overrides apply only to this repository's
+own install, never to a project that installs the module.
+
 `tests/e2e/fork-base.js` runs three real swidges against a local fork of Base: native in, ERC-20 in
 with an approval, and the source leg of a cross-chain route. No real funds move.
 

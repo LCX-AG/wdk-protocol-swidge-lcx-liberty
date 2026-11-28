@@ -39,9 +39,13 @@
   "devDependencies": {
     "@tetherto/wdk-wallet-evm": "1.0.0-beta.27",
     "cross-env": "10.1.0",
-    "jest": "30.4.2",
+    "jest": "30.5.2",
     "standard": "17.1.2",
     "typescript": "5.8.3"
+  },
+  "overrides": {
+    "glob@>=9.0.0 <14.0.2": "14.0.6",
+    "minimatch@>=7.0.0 <11.0.1": "11.0.9"
   },
   "exports": {
     ".": {
